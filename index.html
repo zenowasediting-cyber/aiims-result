@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>AIIMS Portal</title>
+<style>
+/* --- FIRST PAGE STYLES --- */
+body{margin:0;font-family:Arial,sans-serif;background:#f2f2f2}
+.top{background:linear-gradient(#4b8fcc,#1f6fb6);color:#fff;padding:8px 16px;font-size:14px}
+.wrap{width:980px;margin:0 auto;background:#fff;border:1px solid #bbb}
+.head{text-align:center;padding:10px}
+.head h2{margin:0;color:#a11;font-size:30px}
+.banner{background:linear-gradient(#7eb8ea,#5ea4db);color:#fff;text-align:center;padding:10px;font-size:24px}
+.main{display:flex}
+.side{width:180px;border-right:1px solid #ccc;padding:10px}
+.side h3{margin:0;background:#2b74b7;color:#fff;padding:8px;font-size:16px}
+.side a{display:block;padding:8px 4px;color:#23527c;text-decoration:none;border-bottom:1px solid #ddd}
+.content{flex:1;padding:15px}
+.row{display:flex;gap:20px}
+.panel{flex:1;border-radius:12px;padding:18px;min-height:300px}
+.left{background:#f8efcf}
+.right{background:#bfe0fb}
+h4{margin-top:0;font-size:28px;color:#245}
+.btn{display:inline-block;background:linear-gradient(#3f8bd0,#1c5f9b);padding:10px 20px;border-radius:5px;color:#fff;text-decoration:none;cursor:pointer;border:none;font-size:16px}
+input{display:block;width:95%;padding:8px;margin:8px 0}
+.announce{margin:25px auto;border:1px solid #bbb;border-radius:20px;overflow:hidden}
+.announce .t{background:linear-gradient(#4b8fcc,#2b74b7);color:#fff;padding:10px;text-align:center}
+.announce .b{padding:20px;background:#fff}
+.footer{text-align:center;padding:15px;font-size:12px;color:#555}
+
+/* --- SECOND PAGE STYLES --- */
+.result-body{background:#fff;display:flex;justify-content:center;align-items:flex-start;min-height:100vh;padding:30px 0}
+.wrap2{width:1200px;background:#fff;box-shadow:0 0 8px rgba(0,0,0,.08);font-family:Arial,sans-serif}
+.top2{background:#004b9b;color:#fff;height:82px;display:flex;justify-content:space-between;align-items:center;padding:0 55px;font:italic 700 34px Georgia,serif}
+.header2{padding:20px 18px}
+.row2{display:flex;justify-content:space-between;align-items:flex-start}
+.logo2{width:190px;height:190px;border:4px solid #1a3f99;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#1a3f99;font-weight:bold}
+.title2 h1{margin:20px 0 8px;color:#0b4ea2;font:700 40px Georgia,serif}
+.title2 .sub{font:italic 28px Georgia,serif}
+.date2{font-size:32px;margin-top:15px}
+.dots2{border-bottom:6px dotted #0b4ea2;margin:15px 0}
+.result2{text-align:center;font:italic 700 28px Arial;padding:10px 0;border-bottom:3px solid #0b4ea2}
+table{width:100%;border-collapse:collapse}
+td{border:1px dotted #bbb;padding:28px 20px;font-size:28px}
+td.label{font-style:italic;width:21%}
+td.value{width:31%}
+.box{margin-top:30px;border:2px solid #2f69c2}
+.box td{border:2px solid #2f69c2;padding:30px;font-size:30px}
+.box .num{text-align:center;font-weight:700}
+.footerline{border-bottom:4px solid #0b4ea2;margin-top:25px}
+
+/* --- VIEW CONTROLLER --- */
+.hidden { display: none !important; }
+</style>
+</head>
+<body>
+
+<div id="login-page">
+    <div class="top">All India Institute Of Medical Sciences</div>
+    <div class="wrap">
+        <div class="head"><h2>AIIMS B.Sc Courses-2025 Entrance Examination</h2></div>
+        <div class="banner">Welcome To The Login Page</div>
+        <div class="main">
+            <div class="side">
+                <h3>General Links</h3>
+                <a href="#">Home</a>
+                <a href="#">Notification/Advertisement</a>
+                <a href="#">Prospectus</a>
+                <a href="#">Introduction</a>
+                <a href="#">Registration/Login</a>
+            </div>
+            <div class="content">
+                <div class="row">
+                    <div class="panel left">
+                        <h4>Basic Registration & Generation of Code</h4>
+                        <p>Generation of Registration Unique Code (RUC) and Final Registration has been closed.</p>
+                        <p><a class="btn" href="#">Proceed to Basic Registration Form (UG Courses)</a></p>
+                        <div style="border:1px solid #ccc;background:#fff;padding:12px;margin-top:20px">
+                            <b>Compatible Browsers</b>
+                            <p>Internet Explorer 9+, Firefox 3.5+, Google Chrome.</p>
+                        </div>
+                        <p style="color:#b00;font-weight:bold">The candidates who had registered in previous sessions are not required to do new registration.</p>
+                    </div>
+                    <div class="panel right">
+                        <h4>Final Registration (After Generation of Code)</h4>
+                        <p>Registration ID:</p><input>
+                        <p>RUC:</p><input>
+                        <p>Password:</p><input type="password">
+                        <p>Enter Captcha:</p><input>
+                        <div style="display:inline-block;background:#f7e5a4;padding:8px;border:1px solid #999;font-family:monospace;font-size:22px">87822</div>
+                        <p><button class="btn" onclick="showResult()">Login</button></p>
+                    </div>
+                </div>
+                <div class="announce">
+                    <div class="t">Important Announcement</div>
+                    <div class="b">
+                        <ul>
+                            <li>Change in Examination Centre...</li>
+                            <li>If fee amount has been deducted from your account and updated status not reflecting, please wait for 24 hours.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer">Copyright © All India Institute of Medical Sciences. All Rights Reserved.</div>
+    </div>
+</div>
+
+<div id="result-page" class="hidden">
+    <div class="result-body">
+        <div class="wrap2">
+            <div class="top2"><div>Print</div><div>My Page&nbsp;&nbsp; Log</div></div>
+            <div class="header2">
+                <div class="row2">
+                    <div style="display:flex;gap:22px">
+                        <div class="logo2"></div>
+                        <div class="title2"><h1>All India Institute of Medical Sciences</h1><div class="sub">Ansari Nagar, New Delhi - 110608</div></div>
+                    </div>
+                    <div class="date2">4/7/2026</div>
+                </div>
+                <div class="dots2"></div>
+                <div class="result2">Result: AIIMS B.Sc. (Hons.) Nursing Entrance Examination 2026</div>
+                <table>
+                    <tr><td class="label">Candidate Name:</td><td class="value">SAINA</td><td class="label">Registration Id :</td><td>2296546735</td></tr>
+                    <tr><td class="label">Father's Name:</td><td class="value">JITENDER KUMAR</td><td class="label">Roll No.:</td><td>9173461</td></tr>
+                </table>
+                <table class="box">
+                    <tr><td>TOTAL MARKS (OUT OF 100)</td><td class="num">76.334</td><td>OVER ALL RANK</td><td class="num">4059</td></tr>
+                </table>
+                <div class="footerline"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+function showResult() {
+    // Hide the login interface
+    document.getElementById('login-page').classList.add('hidden');
+    // Reveal the result interface
+    document.getElementById('result-page').classList.remove('hidden');
+    // Scroll page back to top automatically
+    window.scrollTo(0, 0);
+}
+</script>
+
+</body>
+</html>
